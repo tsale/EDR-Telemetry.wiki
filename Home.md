@@ -80,3 +80,17 @@ Finally, you'll need to create a pull request to propose your changes to the dev
 After submitting your pull request, the project maintainers will review your changes and provide feedback. If your changes are accepted, they will be merged into the main project under the development branch.
 
 Thank you for your interest in contributing to our project! We appreciate your support!
+
+# Product Documentation References
+
+Below are links to the documentation that we used to populate the comparison table. In cases where the documentation was not clear, we proceeded with lab testing by using methods such as the Atomic Red Team project to retrieve the expected telemetry results.
+
+| EDR Vendor  	| Information                                                                                                                       	|
+|-------------	|-----------------------------------------------------------------------------------------------------------------------------------	|
+| CrowdStrike 	| Private documentation. Documentation received by contributor.                                                                     	|
+| Elastic     	| https://docs.elastic.co/en/integrations/endpoint#logs                                                                             	|
+| LimaCharlie 	| https://doc.limacharlie.io/docs/documentation/0b189c00533e5-reference-events                                                      	|
+| MDE         	| https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-deviceregistryevents-table?view=o365-worldwide 	|
+| SentinelOne 	| Private documentation. Documentation received by contributor.                                                                     	|
+| Sysmon      	| https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon#events                                                            	|
+| WatchGuard  	| https://www.watchguard.com/wgrd-resource-center/docs/watchguard-epdr                                                              	|
