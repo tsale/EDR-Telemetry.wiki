@@ -89,7 +89,7 @@ Below are links to the documentation that we used to populate the comparison tab
 | CrowdStrike 	| Private documentation. Documentation received by contributor.                                                                     	|
 | Elastic     	| https://docs.elastic.co/en/integrations/endpoint#logs                                                                             	|
 | LimaCharlie 	| https://doc.limacharlie.io/docs/documentation/0b189c00533e5-reference-events                                                      	|
-| MDE         	| https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-deviceregistryevents-table?view=o365-worldwide 	|
+| MDE         	| https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-schema-tables?view=o365-worldwide 	|
 | SentinelOne 	| Private documentation. Documentation received by contributor.                                                                     	|
 | Sysmon      	| https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon#events                                                            	|
-| WatchGuard  	| https://www.watchguard.com/wgrd-resource-center/docs/watchguard-epdr                                                              	|
+| WatchGuard  	| https://info.cytomicmodel.com/resources/guides/SIEMConnect/en/SIEMCONNECT-EventDescriptionGuide-EN.pdf                                                              	|
