@@ -66,7 +66,7 @@ After making your changes, you'll need to commit and push them to your forked re
 
 ### Step 5: Create a Pull Request
 
-Finally, you'll need to create a pull request to propose your changes to the development branch of this project.
+Finally, you'll need to create a pull request to propose your changes to the main branch and wait for review.
 
 1. Go to the main repository page on GitHub.
 2. Click the "Pull Requests" tab.
@@ -76,7 +76,7 @@ Finally, you'll need to create a pull request to propose your changes to the dev
 6. Provide a detailed description of your changes, provide proof for the proposed changes (from Official docs/Screenshots), and click "Create Pull Request" to submit your proposal.
 
 
-After submitting your pull request, the project maintainers will review your changes and provide feedback. If your changes are accepted, they will be merged into the main project under the development branch.
+After submitting your pull request, the project maintainers will review your changes and provide feedback. If your changes are accepted, they will be merged into the main project.
 
 Thank you for your interest in contributing to our project! We appreciate your support!
 
