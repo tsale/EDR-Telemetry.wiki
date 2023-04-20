@@ -48,7 +48,7 @@ Before making changes, it's best to create a new branch to work on. This keeps y
 Now you're ready to make your additions or modifications to the main EDR_telem.json file. 
 
 - Make your additions or modifications to the file, following the existing structure and format.
-- Please populate the events with the below attributes from the **Strings** column:
+- Please populate the events with the below attributes from the **JSON Values** column:
 
 | Icons 	| JSON Values               	|
 |-------	|-----------------------	|
