@@ -54,7 +54,7 @@ Now you're ready to make your additions or modifications to the main EDR_telem.j
 |-------	|-----------------------	|
 | 🟩     	| Implemented           	|
 | 🟥     	| Not Implemented       	|
-| 🟧     	| Partially Implemented 	|
+| 🟧     	| Partially	                |
 | ❓     	| Pending Response      	|
 | 🪵     	| Via Windows EventLogs 	|
 
