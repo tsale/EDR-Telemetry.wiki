@@ -50,7 +50,7 @@ Now you're ready to make your additions or modifications to the main EDR_telem.j
 - Make your additions or modifications to the file, following the existing structure and format.
 - Please populate the events with the below attributes from the **Strings** column:
 
-| Icons 	| JSON Strings               	|
+| Icons 	| JSON Values               	|
 |-------	|-----------------------	|
 | 🟩     	| Yes           	        |
 | 🟥     	| No       	                |
