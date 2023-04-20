@@ -50,13 +50,13 @@ Now you're ready to make your additions or modifications to the main EDR_telem.j
 - Make your additions or modifications to the file, following the existing structure and format.
 - Please populate the events with the below attributes from the **Strings** column:
 
-| Icons 	| Strings               	|
+| Icons 	| JSON Strings               	|
 |-------	|-----------------------	|
-| 🟩     	| Implemented           	|
-| 🟥     	| Not Implemented       	|
+| 🟩     	| Yes           	        |
+| 🟥     	| No       	                |
 | 🟧     	| Partially	                |
-| ❓     	| Pending Response      	|
-| 🪵     	| Via Windows EventLogs 	|
+| ❓     	| Pending                	|
+| 🪵     	| Via EventLogs           	|
 
 Note that the icons are used only when editing the CSV——not the JSON file. The *convert.py* script under *tools* can convert the String values to Icons for better visual representation of the values when converting from JSON to CSV.
 
