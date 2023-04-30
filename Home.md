@@ -93,3 +93,4 @@ Below are links to the documentation that we used to populate the comparison tab
 | SentinelOne 	| Private documentation. Documentation received by contributor.                                                                     	|
 | Sysmon      	| https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon#events                                                            	|
 | WatchGuard  	| https://info.cytomicmodel.com/resources/guides/SIEMConnect/en/SIEMCONNECT-EventDescriptionGuide-EN.pdf                                                              	|
+| ESET          | https://help.eset.com/ei_rules/1.10/en-US/rule_syntax.html?apicall.html
