@@ -94,3 +94,5 @@ Below are links to the documentation that we used to populate the comparison tab
 | Sysmon      	| https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon#events                                                            	|
 | WatchGuard  	| https://info.cytomicmodel.com/resources/guides/SIEMConnect/en/SIEMCONNECT-EventDescriptionGuide-EN.pdf                                                              	|
 | ESET          | https://help.eset.com/ei_rules/1.10/en-US/rule_syntax.html?apicall.html
+| Cybereason    | Private documentation. Documentation received by contributor.
+| Trellix       | https://developer.manage.trellix.com/mvision/apis/searches (More detailed info on the PR [here](https://github.com/tsale/EDR-Telemetry/pull/5#issuecomment-1515933419))
