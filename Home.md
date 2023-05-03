@@ -96,3 +96,4 @@ Below are links to the documentation that we used to populate the comparison tab
 | ESET          | https://help.eset.com/ei_rules/1.10/en-US/rule_syntax.html?apicall.html
 | Cybereason    | Private documentation. Documentation received by contributor.
 | Trellix       | https://developer.manage.trellix.com/mvision/apis/searches (More detailed info on the PR [here](https://github.com/tsale/EDR-Telemetry/pull/5#issuecomment-1515933419))
+| Carbon Black  | https://developer.carbonblack.com/reference/carbon-black-cloud/platform/latest/platform-search-fields/
