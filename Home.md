@@ -99,3 +99,4 @@ Below are links to the documentation that we used to populate the comparison tab
 | Trellix       | https://developer.manage.trellix.com/mvision/apis/searches (More detailed info on the PR [here](https://github.com/tsale/EDR-Telemetry/pull/5#issuecomment-1515933419))
 | Carbon Black  | https://developer.carbonblack.com/reference/carbon-black-cloud/platform/latest/platform-search-fields/
 | Cortex XDR    | https://docs-cortex.paloaltonetworks.com/r/Cortex-XDR/Cortex-XDR-Pro-Administrator-Guide/Endpoint-Data-Collection
+| HarFang EDR   | Private documentation. Documentation received by contributor.
