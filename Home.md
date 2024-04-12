@@ -52,9 +52,9 @@ Now you're ready to make your additions or modifications to the main EDR_telem.j
 
 | CSV Values 	| JSON Values               	| Description
 |-------	|-----------------------	|-----------------------
-| 🟩     	| Yes           	        | Implemented
-| 🟥     	| No       	                | Not Implemented
-| 🟧     	| Partially	                | Partially Implemented
+| ✅     	| Yes           	        | Implemented
+| ❌     	| No       	                | Not Implemented
+| ⚠️     	| Partially	                | Partially Implemented
 | ❓     	| Pending                	| Pending Response
 | 🪵     	| Via EventLogs           	| Via Windows EventLogs
 | 🎚️     	| Via EnablingTelemetry         | Additional telemetry that can be enabled easily as part of the EDR product but is not on by default.
