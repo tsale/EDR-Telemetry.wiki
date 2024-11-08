@@ -1,6 +1,6 @@
-# Awesome EDR Telemetry FAQ
+# EDR Telemetry FAQ
 
-## 1. What is Awesome EDR Telemetry?
+## 1. What is EDR Telemetry?
 Awesome Telemetry is a list of telemetry produced by EDR (Endpoint Detection and Response) products and tools that are used to create verbose logs for augmenting existing data sources. The main goal of this repository is to encourage EDR vendors to be more transparent about the telemetry they provide to their customers.
 
 ## 2. What is the purpose of this repository?
