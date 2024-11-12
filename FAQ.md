@@ -13,7 +13,7 @@ No, the telemetry of the EDR products listed here may improve over time. The `la
 Yes! We are looking into mapping the Table Event Categories and Sub-Categories to MITRE ATT&CK®. We are also considering creating mappings for the Mitre DEF3ND project. 
 
 ## 5. How is telemetry defined in this context?
-Telemetry is defined as a source of data that are automatically collected and transmitted by a sensor in real-time or close to real-time.
+EDR Telemetry for this project is defined as a source of data or an event that is automatically collected and transmitted by a sensor in real-time or close to real-time as the event occurs. It does **NOT** include historical events prior to EDR installation, live querying of artifacts, or access to artifacts on a system.
 
 ## 6. What criteria are used for including telemetry events in the Telemetry Comparison Table?
 The Telemetry Comparison Table focuses on out-of-the-box events and not on signals (detections/correlating events) or additional modules/integrations. This is because tracking different configurations and including different modules offered by EDR vendors would be challenging. Therefore, only out-of-the-box default telemetry events available to customers after installing the sensor are considered for comparison.
